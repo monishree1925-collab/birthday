@@ -1,0 +1,147 @@
+Index
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday My Personal Dr. D 😾</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #ff758c, #ff7eb3);
+  color: white;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+/* Falling hearts */
+.heart {
+  position: fixed;
+  top: -10px;
+  font-size: 20px;
+  animation: fall linear infinite;
+}
+
+@keyframes fall {
+  to { transform: translateY(110vh); }
+}
+
+.tap {
+  margin-top: 120px;
+  font-size: 1.4em;
+  animation: pulse 1.8s infinite;
+}
+
+@keyframes pulse {
+  0% { opacity: 0.5; }
+  50% { opacity: 1; }
+  100% { opacity: 0.5; }
+}
+
+.hidden { display: none; }
+
+.section {
+  background: rgba(255,255,255,0.15);
+  margin: 30px auto;
+  padding: 30px;
+  width: 92%;
+  max-width: 780px;
+  border-radius: 25px;
+  backdrop-filter: blur(10px);
+}
+
+p {
+  font-size: 1.15em;
+  line-height: 1.8;
+  text-align: left;
+}
+
+.gallery img {
+  width: 100%;
+  max-width: 280px;
+  margin: 10px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+</style>
+</head>
+
+<body onclick="startSurprise()">
+
+<div id="start">
+  <div class="tap">🎂 Tap Anywhere for Birthday Surprise 💗</div>
+</div>
+
+<div id="content" class="hidden">
+
+<h1>🎉 Happy Birthday My Personal Dr. D 😾 🎂</h1>
+<h2>Always yours, Moni 💗</h2>
+
+<div class="section">
+<p>
+Dekho phele toh <strong>Happy Birthday 🎂</strong> ok <br><br>
+
+Now sunno smjho dhyaan se <br>
+Ldne bohot lg gye ho bhyii app 😒 knowing the fact ki meri night nd next day full overthinking mein jayegi still… even abhi likhte hue bhi im really crying toh yeah mere control mein nhi hai smjho isko… ☹️  
+I can’t control this like you do ok toh please be considerate about this. <br><br>
+
+Chlo abh next yeah ki you should be knowing by this time ki how much <strong>I LOVE YOU AND I LOVE YOU</strong>.  
+Bohot zyda miss krti hoon on daily basis can’t even express how much… missing your arms in which i could sleep peacefully 🥺.  
+Thank you for being my guiding light… <br><br>
+
+Thanks for being there in my life pta nhi kaise achank se ake life hi change krdi meri…  
+wish you could stay forever with me…  
+<strong>shaddi mt krna bhyii dil toot jayega mera 😅</strong> <br><br>
+
+Just remember ki you will hold a very special place in my heart forever no matter what. <br><br>
+
+<strong>Happy Birthday 🎂🎉🎊🎁 once again</strong> <br>
+May all your wishes come true and you get that happiness and success — you deserve the best. <br><br>
+
+<strong>HAPPY BIRTHDAY 🎂  
+LOVE YOU 😘</strong>
+</p>
+</div>
+
+<div class="section">
+<h2>📸 Our Memories</h2>
+<div class="gallery">
+  <img src="photo1.jpg">
+  <img src="photo2.jpg">
+  <img src="photo3.jpg">
+</div>
+</div>
+
+</div>
+
+<!-- ONLINE MUSIC -->
+<iframe id="music" width="0" height="0"
+src="https://www.youtube.com/embed/AJtDXIazrMo?autoplay=1&loop=1&playlist=AJtDXIazrMo"
+allow="autoplay">
+</iframe>
+
+<script>
+function startSurprise() {
+  document.getElementById("start").style.display = "none";
+  document.getElementById("content").classList.remove("hidden");
+  hearts();
+  document.body.onclick = null;
+}
+
+function hearts() {
+  setInterval(() => {
+    const heart = document.createElement("div");
+    heart.className = "heart";
+    heart.innerHTML = "💖";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.animationDuration = (Math.random() * 3 + 2) + "s";
+    document.body.appendChild(heart);
+    setTimeout(() => heart.remove(), 5000);
+  }, 300);
+}
+</script>
+
+</body>
+</html>
